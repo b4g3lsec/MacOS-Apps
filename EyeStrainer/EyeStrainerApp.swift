@@ -50,10 +50,10 @@ struct EyeStrainerApp: App {
                     // Reset timer automatically after alert
                     if pause {
                         pause = false
-                        timeRemaining = EyeStrainerApp.TIMER
+                        timeRemaining = EyeStrainerApp.PAUSE
                     } else {
                         pause = true
-                        timeRemaining = EyeStrainerApp.PAUSE
+                        timeRemaining = EyeStrainerApp.TIMER
                     }
                     triggerAlert()
                 }
