@@ -35,3 +35,4 @@ At the end of every timer there is an alert sound (Submarine).
 
 ## Next Ideas
 Choosing the alert sound.
+Visual Alert option.
